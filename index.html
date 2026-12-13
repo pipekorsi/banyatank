@@ -147,7 +147,7 @@ ITEMS=D.map((r,i)=>{
   const s=P(r.s), e=r.e?P(r.e):null;
   const ds=Math.round((s-today)/DAY), de=e?Math.round((e-today)/DAY):null;
   const state=(de!==null&&de<0)?'over':ds>0?'soon':'on';
-  return {id:i,name:r.n,brand:r.b,store:r.st,cat:r.c,price:r.p,old:r.o,pack:r.pk,unit:r.up,code:r.code,note:r.note||'',s,e,ds,de,state,img:r.img||null,
+  return {id:i,name:r.n,brand:r.b,store:r.st,cat:r.c,price:r.p,old:r.o,pack:r.pk,unit:r.up,code:r.code,note:r.note||'',stock:!!r.stock,s,e,ds,de,state,img:r.img||null,
     disc:r.o?Math.round((1-r.p/r.o)*100):0};
 });
 }
@@ -160,7 +160,7 @@ const range=it=>it.e?fmtD(it.s)+'–'+fmtD(it.e):'from '+fmtD(it.s);
 function pill(it){
   if(it.state==='over')return ['over','Expired'];
   if(it.state==='soon')return ['soon',it.ds===1?'Starts tomorrow':'In '+it.ds+' d'];
-  if(it.de===null)return ['on','Until sold out'];
+  if(it.de===null)return ['on',it.stock?'Until sold out':'No end date'];
   return it.de===0?['end','Ends today']:['on',it.de+' d left'];
 }
 
@@ -234,14 +234,14 @@ let lastFocus=null;
 function openSheet(it,from){
   lastFocus=from;
   const [pc,pt]=pill(it);
-  const left=it.state==='on'?(it.de===null?'On sale while stocks last':it.de===0?'Last day today':it.de+' more day'+(it.de>1?'s':'')):it.state==='soon'?'Starts in '+it.ds+' day'+(it.ds>1?'s':''):'Ended '+(-it.de)+' day'+(-it.de>1?'s':'')+' ago';
-  const period=it.e?fmtL(it.s)+' – '+fmtL(it.e):'From '+fmtL(it.s)+', while stocks last';
+  const left=it.state==='on'?(it.de===null?(it.stock?'On sale while stocks last':'No end date given'):it.de===0?'Last day today':it.de+' more day'+(it.de>1?'s':'')):it.state==='soon'?'Starts in '+it.ds+' day'+(it.ds>1?'s':''):'Ended '+(-it.de)+' day'+(-it.de>1?'s':'')+' ago';
+  const period=it.e?fmtL(it.s)+' – '+fmtL(it.e):'From '+fmtL(it.s)+(it.stock?', while stocks last':', no end date given');
   const sh=document.getElementById('sheet');
   sh.innerHTML='<div class="ph"><button type="button" class="x" id="close" aria-label="Close">×</button>'+photo(it)+'</div>'
    +'<div class="sb"><h3>'+it.name+'</h3>'
    +'<div class="big"><span class="now '+(it.old?'sale':'')+'">'+money(it.price)+'</span>'+(it.old?'<span class="was">'+money(it.old)+'</span><span class="save">Save '+money(it.old-it.price)+' (−'+it.disc+'%)</span>':'')+'</div>'
    +'<span class="pill '+pc+'">'+pt+'</span>'
-   +'<dl><dt>Store</dt><dd>'+STORE[it.store]+'</dd><dt>Brand</dt><dd>'+it.brand+'</dd><dt>Category</dt><dd>'+CATS[it.cat][0]+'</dd>'
+   +'<dl><dt>Store</dt><dd>'+STORE[it.store]+'</dd>'+(it.brand?'<dt>Brand</dt><dd>'+it.brand+'</dd>':'')+'<dt>Category</dt><dd>'+CATS[it.cat][0]+'</dd>'
    +'<dt>Sale period</dt><dd>'+period+'<br><span style="color:var(--muted)">'+left+'</span></dd>'
    +'<dt>Pack</dt><dd>'+it.pack+'</dd><dt>Unit price</dt><dd>'+it.unit+'</dd><dt>Product code</dt><dd>'+it.code+'</dd>'
    +(it.note?'<dt>Details</dt><dd>'+it.note+'</dd>':'')+'</dl></div>';

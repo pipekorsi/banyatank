@@ -40,7 +40,8 @@
   "s": "2026-12-21",
   "e": null,
   "note": "Sült almás, szilvás-fahéjas vagy vaníliás kifli ízű",
-  "img": "img/aldi-681642.jpg"
+  "img": "img/aldi-681642.jpg",
+  "stock": true
  },
  {
   "n": "Párolt vöröskáposzta",
@@ -54,7 +55,8 @@
   "code": "798336",
   "s": "2026-12-21",
   "e": null,
-  "img": "img/aldi-798336.jpg"
+  "img": "img/aldi-798336.jpg",
+  "stock": true
  },
  {
   "n": "Női velúr bőrcsizma",
@@ -69,7 +71,8 @@
   "s": "2026-12-17",
   "e": null,
   "note": "Juhszőrme béléssel, valódi bőr",
-  "img": "img/aldi-748008.jpg"
+  "img": "img/aldi-748008.jpg",
+  "stock": true
  },
  {
   "n": "Öntöttvas serpenyő vagy nyeles lábas",
@@ -84,7 +87,8 @@
   "s": "2026-12-21",
   "e": null,
   "note": "Serpenyő (Ø kb. 23 cm), grillserpenyő (Ø kb. 26 cm) vagy nyeles lábas fedővel (Ø kb. 17,5 cm). Max. 250 °C-ig hőálló.",
-  "img": "img/aldi-748773.jpg"
+  "img": "img/aldi-748773.jpg",
+  "stock": true
  },
  {
   "n": "Mini mozzarella",
@@ -143,7 +147,8 @@
   "s": "2026-12-14",
   "e": null,
   "note": "Savanyú káposzta szalonnával vagy vöröskáposzta almával és gesztenyével",
-  "img": "img/aldi-269131.jpg"
+  "img": "img/aldi-269131.jpg",
+  "stock": true
  },
  {
   "n": "Olasz tészta",
@@ -158,7 +163,8 @@
   "s": "2026-12-14",
   "e": null,
   "note": "Többféle, vegán",
-  "img": "img/aldi-111707.jpg"
+  "img": "img/aldi-111707.jpg",
+  "stock": true
  },
  {
   "n": "Konyharuha- és kéztörlőkészlet, 3 részes",
@@ -173,7 +179,8 @@
   "s": "2026-12-10",
   "e": null,
   "note": "100% pamut. 2 db konyharuha (kb. 50 × 70 cm) és 1 db frottír kéztörlő (kb. 50 × 50 cm)",
-  "img": "img/aldi-755396.jpg"
+  "img": "img/aldi-755396.jpg",
+  "stock": true
  },
  {
   "n": "Mini gofrisütő",
@@ -188,7 +195,8 @@
   "s": "2026-12-10",
   "e": null,
   "note": "Max. 550 W, tapadásgátló bevonattal, automatikus kikapcsolás. 3 év jótállás",
-  "img": "img/aldi-749657.jpg"
+  "img": "img/aldi-749657.jpg",
+  "stock": true
  },
  {
   "n": "Sajtreszelő",
@@ -203,6 +211,66 @@
   "s": "2026-12-10",
   "e": null,
   "note": "Különböző modellek",
-  "img": "img/aldi-752861.jpg"
+  "img": "img/aldi-752861.jpg",
+  "stock": true
+ },
+ {
+  "n": "Camembert krém",
+  "b": "Milbona",
+  "st": "lidl",
+  "c": "dairy",
+  "p": 999,
+  "o": null,
+  "pk": "150 g",
+  "up": "6660 Ft/kg",
+  "code": "7713965",
+  "s": "2026-12-10",
+  "e": null,
+  "note": "54% camembert sajttal, nyári szarvasgombával és csiperkegombával",
+  "img": "img/lidl-7713965.jpg"
+ },
+ {
+  "n": "Prémium öntöttvas serpenyő / grillserpenyő",
+  "b": "SilverCrest",
+  "st": "lidl",
+  "c": "household",
+  "p": 4999,
+  "o": null,
+  "pk": "darab",
+  "up": "4999 Ft/db",
+  "code": "517485",
+  "s": "2026-12-10",
+  "e": null,
+  "note": "Zománcbevonat, minden főzőfelületen használható. Barázdált vagy sima felületű; kb. 28 × 25 × 4,5 cm vagy Ø kb. 26 cm",
+  "img": "img/lidl-517485.jpg"
+ },
+ {
+  "n": "Szárított sárgabarack",
+  "b": "",
+  "st": "lidl",
+  "c": "pantry",
+  "p": 999,
+  "o": 1299,
+  "pk": "200 g/csomag",
+  "up": "4995 Ft/kg",
+  "code": "80894",
+  "s": "2026-12-12",
+  "e": "2026-12-13",
+  "img": "img/lidl-80894.jpg"
+ },
+ {
+  "n": "Rádióvezérelt időjárás-állomás",
+  "b": "Livarno",
+  "st": "lidl",
+  "c": "household",
+  "p": 3999,
+  "o": null,
+  "pk": "darab",
+  "up": "3999 Ft/db",
+  "code": "547126",
+  "s": "2026-12-14",
+  "e": null,
+  "note": "Hőmérséklet- és páratartalom-kijelzés kül- és beltérre, szobaklíma-értékelés öt lépcsőben, rádióvezérelt óra automatikus időbeállítással",
+  "img": "img/lidl-547126.jpg"
  }
 ]

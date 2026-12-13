@@ -29,5 +29,6 @@ Live site: https://pipekorsi.github.io/banyatank/
 | `pk`, `up` | Pack size, unit price text |
 | `code` | Store product code |
 | `s`, `e` | First and last day of the sale (`YYYY-MM-DD`); `e` is `null` while stocks last |
+| `stock` | `true` when the catalog says the sale runs while stocks last |
 | `note` | Optional extra details |
 | `img` | Path to the photo |
